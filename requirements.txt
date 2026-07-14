@@ -1,11 +1,11 @@
 openai==0.27.4
-llama-index==0.6.37
+llama-index==0.13.0
 mygene==3.2.2
-biopython==1.81
+biopython==1.87
 colorama==0.4.6
 tiktoken==0.3.0
 backoff==2.2.1
-black==23.3.0
+black==26.3.1
 isort==5.12.0
 pre-commit==3.2.2
 markdown==3.4.3
